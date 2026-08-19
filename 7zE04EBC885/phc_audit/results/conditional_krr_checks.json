@@ -1,0 +1,343 @@
+{
+  "n_rows": 36,
+  "max_XeqC_rel": 4.699057708023649e-14,
+  "min_XneqC_rel": 0.05024771839110748,
+  "rows": [
+    {
+      "mode": "XeqC",
+      "kernel": "tps",
+      "geom": "one_shell",
+      "lam": 0.0,
+      "rel_pred": 3.4100784112308785e-16,
+      "rel_A": 0.0,
+      "min_eig_KQ": 0.7561605606108487,
+      "qdim": 5,
+      "N": 11
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "tps",
+      "geom": "one_shell",
+      "lam": 0.01,
+      "rel_pred": 3.3666987642722005e-16,
+      "rel_A": 0.0,
+      "min_eig_KQ": 0.7561605606108487,
+      "qdim": 5,
+      "N": 11
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "tps",
+      "geom": "one_shell",
+      "rel_pred": 0.12302558902578474
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "tps",
+      "geom": "multi_narrow",
+      "lam": 0.0,
+      "rel_pred": 1.399044233177604e-14,
+      "rel_A": 1.1488592624092277e-16,
+      "min_eig_KQ": 0.13523939273416064,
+      "qdim": 15,
+      "N": 21
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "tps",
+      "geom": "multi_narrow",
+      "lam": 0.01,
+      "rel_pred": 1.4850844151064668e-14,
+      "rel_A": 1.1488592624092277e-16,
+      "min_eig_KQ": 0.13523939273416064,
+      "qdim": 15,
+      "N": 21
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "tps",
+      "geom": "multi_narrow",
+      "rel_pred": 0.24282592945809658
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "tps",
+      "geom": "random",
+      "lam": 0.0,
+      "rel_pred": 2.3169617675498073e-15,
+      "rel_A": 1.8578924505085204e-16,
+      "min_eig_KQ": 0.9420243758405521,
+      "qdim": 7,
+      "N": 13
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "tps",
+      "geom": "random",
+      "lam": 0.01,
+      "rel_pred": 2.276289010829286e-15,
+      "rel_A": 1.8578924505085204e-16,
+      "min_eig_KQ": 0.9420243758405521,
+      "qdim": 7,
+      "N": 13
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "tps",
+      "geom": "random",
+      "rel_pred": 0.25570047363553144
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "softtps0.1",
+      "geom": "one_shell",
+      "lam": 0.0,
+      "rel_pred": 4.546086110468888e-16,
+      "rel_A": 2.1050244769129897e-17,
+      "min_eig_KQ": 0.7312497184043563,
+      "qdim": 5,
+      "N": 11
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "softtps0.1",
+      "geom": "one_shell",
+      "lam": 0.01,
+      "rel_pred": 4.094680240943195e-16,
+      "rel_A": 2.1050244769129897e-17,
+      "min_eig_KQ": 0.7312497184043563,
+      "qdim": 5,
+      "N": 11
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "softtps0.1",
+      "geom": "one_shell",
+      "rel_pred": 0.05024771839110748
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "softtps0.1",
+      "geom": "multi_narrow",
+      "lam": 0.0,
+      "rel_pred": 8.087097884347766e-15,
+      "rel_A": 6.526254591133931e-17,
+      "min_eig_KQ": 0.1179737370885161,
+      "qdim": 15,
+      "N": 21
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "softtps0.1",
+      "geom": "multi_narrow",
+      "lam": 0.01,
+      "rel_pred": 8.3614275188271e-15,
+      "rel_A": 6.526254591133931e-17,
+      "min_eig_KQ": 0.1179737370885161,
+      "qdim": 15,
+      "N": 21
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "softtps0.1",
+      "geom": "multi_narrow",
+      "rel_pred": 1.7950713855610134
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "softtps0.1",
+      "geom": "random",
+      "lam": 0.0,
+      "rel_pred": 1.9745121629509837e-15,
+      "rel_A": 3.6264294245084867e-16,
+      "min_eig_KQ": 1.071834452550157,
+      "qdim": 7,
+      "N": 13
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "softtps0.1",
+      "geom": "random",
+      "lam": 0.01,
+      "rel_pred": 1.9352584921699296e-15,
+      "rel_A": 3.6264294245084867e-16,
+      "min_eig_KQ": 1.071834452550157,
+      "qdim": 7,
+      "N": 13
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "softtps0.1",
+      "geom": "random",
+      "rel_pred": 0.07330858923073838
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "gaussian",
+      "geom": "one_shell",
+      "lam": 0.0,
+      "rel_pred": 4.712276285375512e-16,
+      "rel_A": 1.0458008597115346e-16,
+      "min_eig_KQ": 0.4312190073957086,
+      "qdim": 5,
+      "N": 11
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "gaussian",
+      "geom": "one_shell",
+      "lam": 0.01,
+      "rel_pred": 4.184237245608798e-16,
+      "rel_A": 1.0458008597115346e-16,
+      "min_eig_KQ": 0.4312190073957086,
+      "qdim": 5,
+      "N": 11
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "gaussian",
+      "geom": "one_shell",
+      "rel_pred": 0.050363292094072164
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "gaussian",
+      "geom": "multi_narrow",
+      "lam": 0.0,
+      "rel_pred": 4.699057708023649e-14,
+      "rel_A": 6.708340046753437e-17,
+      "min_eig_KQ": 0.015289801377701862,
+      "qdim": 15,
+      "N": 21
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "gaussian",
+      "geom": "multi_narrow",
+      "lam": 0.01,
+      "rel_pred": 2.7717536904426604e-14,
+      "rel_A": 6.708340046753437e-17,
+      "min_eig_KQ": 0.015289801377701862,
+      "qdim": 15,
+      "N": 21
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "gaussian",
+      "geom": "multi_narrow",
+      "rel_pred": 0.26599514528012813
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "gaussian",
+      "geom": "random",
+      "lam": 0.0,
+      "rel_pred": 6.393586079380004e-16,
+      "rel_A": 7.136109565284245e-16,
+      "min_eig_KQ": 0.5818144803685364,
+      "qdim": 7,
+      "N": 13
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "gaussian",
+      "geom": "random",
+      "lam": 0.01,
+      "rel_pred": 5.672426684359127e-16,
+      "rel_A": 7.136109565284245e-16,
+      "min_eig_KQ": 0.5818144803685364,
+      "qdim": 7,
+      "N": 13
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "gaussian",
+      "geom": "random",
+      "rel_pred": 0.10943690590435064
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "matern32",
+      "geom": "one_shell",
+      "lam": 0.0,
+      "rel_pred": 5.469914033666121e-16,
+      "rel_A": 0.0,
+      "min_eig_KQ": 0.3504675456090196,
+      "qdim": 5,
+      "N": 11
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "matern32",
+      "geom": "one_shell",
+      "lam": 0.01,
+      "rel_pred": 4.616412708702275e-16,
+      "rel_A": 0.0,
+      "min_eig_KQ": 0.3504675456090196,
+      "qdim": 5,
+      "N": 11
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "matern32",
+      "geom": "one_shell",
+      "rel_pred": 0.06569962451615802
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "matern32",
+      "geom": "multi_narrow",
+      "lam": 0.0,
+      "rel_pred": 1.1981551827400715e-15,
+      "rel_A": 5.956827873262444e-17,
+      "min_eig_KQ": 0.0617953112730185,
+      "qdim": 15,
+      "N": 21
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "matern32",
+      "geom": "multi_narrow",
+      "lam": 0.01,
+      "rel_pred": 1.2921037670313168e-15,
+      "rel_A": 5.956827873262444e-17,
+      "min_eig_KQ": 0.0617953112730185,
+      "qdim": 15,
+      "N": 21
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "matern32",
+      "geom": "multi_narrow",
+      "rel_pred": 0.20468697647013098
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "matern32",
+      "geom": "random",
+      "lam": 0.0,
+      "rel_pred": 3.6627113634469706e-16,
+      "rel_A": 2.5414580578646145e-16,
+      "min_eig_KQ": 0.2734388386158584,
+      "qdim": 7,
+      "N": 13
+    },
+    {
+      "mode": "XeqC",
+      "kernel": "matern32",
+      "geom": "random",
+      "lam": 0.01,
+      "rel_pred": 4.343738180963613e-16,
+      "rel_A": 2.5414580578646145e-16,
+      "min_eig_KQ": 0.2734388386158584,
+      "qdim": 7,
+      "N": 13
+    },
+    {
+      "mode": "XneqC",
+      "kernel": "matern32",
+      "geom": "random",
+      "rel_pred": 0.08708427562338555
+    }
+  ]
+}

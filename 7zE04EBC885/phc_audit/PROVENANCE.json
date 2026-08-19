@@ -1,0 +1,39 @@
+{
+  "audit_role": "independent_theory_methods_verifier",
+  "date": "2026-08-19",
+  "verdict_pre_run": "BLOCKED",
+  "verdict_prereg": "REJECTED_BEFORE_RUN",
+  "claimed_unpublished": {
+    "tag": "gate1b-rc1",
+    "sha": "cfc1121a17ce70975ea168d09719f1a20972cf49",
+    "resolved": false
+  },
+  "public_heads": {
+    "xolod7/polyharmonic-cascade": "36946cc01496e8ae5264bec20dc90d3f123b0842",
+    "Gyrteru0/ai134213w": "3b1b260855a3d4d7cbdb6e33ff3ae52c4dda2feb",
+    "Gyrteru0/3e12321312": "668d9edfd66392d2d0060a2d3da0be4149ec5e1c",
+    "Gyrteru0/ai44213421": "e055a7a037db84a478ba0c4570d75be793d55c9a",
+    "Gyrteru0/1232312": "104184a14d747e0c971bb8eccb9e701d16a15628",
+    "Gyrteru0/ai124214321": "962ceb3a339e7eb724e3d201c7a75b33dda65c61",
+    "Gyrteru0/jfifiei": "b36485610d021f71311b73bf44f0111ccd8acb5f",
+    "Gyrteru0/dfgfdgdfgdfg": "b9b143b463d2f3992bc49ac4638d0e1744dc094e"
+  },
+  "reference_base_for_public_tests": "Gyrteru0/ai134213w@3b1b260855a3d4d7cbdb6e33ff3ae52c4dda2feb",
+  "public_one_layer_pytest": "206 passed",
+  "independent_pytest": "106 passed",
+  "papers": [
+    "2512.12731",
+    "2512.16718",
+    "2512.17671",
+    "2512.19524",
+    "2605.26067"
+  ],
+  "not_run": [
+    "final_nonlinear_factorial",
+    "agop_full",
+    "varpro_smoke",
+    "r3_backend",
+    "higgs",
+    "mnist"
+  ]
+}

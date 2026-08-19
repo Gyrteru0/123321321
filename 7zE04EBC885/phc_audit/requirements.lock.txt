@@ -1,0 +1,5 @@
+# Independent audit package lock (numpy path).
+# Public Gate 1A suite additionally used torch==2.13.0+cpu (not required here).
+numpy==2.3.5
+scipy==1.17.1
+pytest==9.0.3
